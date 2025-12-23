@@ -1,0 +1,11 @@
+com\ai\rag\service\PageChunk.class
+com\ai\rag\config\CorsConfig.class
+com\ai\rag\service\RagService.class
+com\ai\rag\service\ChatMemoryService.class
+com\ai\rag\service\PdfService.class
+com\ai\rag\controller\PdfController.class
+com\ai\rag\controller\ChatController.class
+com\ai\rag\config\OllamaConfig.class
+com\ai\rag\config\ChromaConfig.class
+com\ai\rag\service\EmbeddingService.class
+com\ai\rag\CourseRagApplication.class

@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\config\ChromaConfig.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\config\CorsConfig.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\service\ChatMemoryService.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\controller\ChatController.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\service\EmbeddingService.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\controller\PdfController.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\CourseRagApplication.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\config\OllamaConfig.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\service\PdfService.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\service\PageChunk.java
+C:\Users\hp\Documents\AI\course-rag\src\main\java\com\ai\rag\service\RagService.java
